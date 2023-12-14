@@ -1,0 +1,1 @@
+一位朋友整理的大厂的AIGC落地项目的文档：https://www.yuque.com/wikidesign/vngzgk
