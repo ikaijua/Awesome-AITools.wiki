@@ -1,0 +1,2 @@
+大语言模型书籍
+- 《大语言模型》：[Github LLMBook-zh/LLMBook-zh.github.io](https://github.com/LLMBook-zh/LLMBook-zh.github.io), ![GitHub Repo stars](https://img.shields.io/github/stars/LLMBook-zh/LLMBook-zh.github.io?style=social)
