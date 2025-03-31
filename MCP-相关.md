@@ -1,0 +1,1 @@
+MCP中文入门教程：https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide
