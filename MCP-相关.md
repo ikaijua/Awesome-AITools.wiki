@@ -1,1 +1,2 @@
-MCP中文入门教程：https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide
+- MCP中文入门教程：https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide
+- HuggingFace出的MCP教程，地址：https://huggingface.co/mcp-course
