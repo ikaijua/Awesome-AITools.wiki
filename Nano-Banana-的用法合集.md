@@ -15,7 +15,8 @@ prompt：
 第二张图按照第一张图的风格生成一个高级的手机背面渲染图，用于手机产品发布会，闪光灯和摄像头的位置注意不要修改
 
 生成的图片结果：
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/febea88c-c677-451b-ad8d-fb37f132e1b7" />
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/46c5d3d6-01ee-4ab5-840d-f36f595cef87" />
 
 
 参考文章：
