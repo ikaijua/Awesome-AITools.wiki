@@ -1,9 +1,21 @@
-Nano Banana用法合集
-
 ### 1. 制作手办
 create a 1/7 scale commercialized figure of thecharacter in the illustration, in a realistic styie and environment.Place the figure on a computer desk, using a circular transparent acrylic base without any text.On the computer screen, display the ZBrush modeling process of the figure.Next to the computer screen, place a BANDAl-style toy packaging box printedwith the original artwork.
 
 ![linyuner-2](https://github.com/user-attachments/assets/22429604-9b96-4b9f-aaa3-e1f057a92fa0)
+
+### 2. 制作产品效果图
+示例
+
+prompt：
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/b76878e9-6bc9-4075-b683-57b3230403dd" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/d5313ae6-c3dc-4474-92a3-47cbd5ed9e90" />
+
+第二张图按照第一张图的风格生成一个高级的手机背面渲染图，用于手机产品发布会，闪光灯和摄像头的位置注意不要修改
+
+生成的图片结果：
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/febea88c-c677-451b-ad8d-fb37f132e1b7" />
 
 
 参考文章：
