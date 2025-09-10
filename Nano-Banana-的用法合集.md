@@ -1,6 +1,6 @@
 在线网站：
-1. [aistudio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview)
-2. [gemini](https://gemini.google.com/app)
+1.  [gemini](https://gemini.google.com/app)
+2. [aistudio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview)
 3. [lmarea.ai](https://lmarena.ai/?mode=direct&chat-modality=image)
 
 ### 1. 制作手办
