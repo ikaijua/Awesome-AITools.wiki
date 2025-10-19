@@ -1,1 +1,0 @@
-- [AI书籍](https://github.com/ikaijua/Awesome-AITools/wiki/AI%E4%B9%A6%E7%B1%8D)
