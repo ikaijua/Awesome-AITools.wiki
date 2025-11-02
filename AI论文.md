@@ -1,3 +1,3 @@
 - 美团光年之外产品负责人-谢青池：[终版：AI演义，36篇论文开启你的探索之旅.pdf](https://github.com/user-attachments/files/23289027/AI.36.pdf)
   - https://w7py8ou4dk.feishu.cn/wiki/KacewdlmSiSGC9kUOKDch9gwnKf
-- [https://github.com/ikaijua/Awesome-AITools/wiki/Ilya-Sutskever%E6%8E%A8%E8%8D%90%E7%9A%84%E5%85%B3%E9%94%AE-AI-%E7%A0%94%E7%A9%B6%E8%AE%BA%E6%96%87](https://github.com/ikaijua/Awesome-AITools/wiki/Ilya-Sutskever%E6%8E%A8%E8%8D%90%E7%9A%84%E5%85%B3%E9%94%AE-AI-%E7%A0%94%E7%A9%B6%E8%AE%BA%E6%96%87)
+- [Ilya Sutskever推荐的关键 AI 研究论文](https://github.com/ikaijua/Awesome-AITools/wiki/Ilya-Sutskever%E6%8E%A8%E8%8D%90%E7%9A%84%E5%85%B3%E9%94%AE-AI-%E7%A0%94%E7%A9%B6%E8%AE%BA%E6%96%87)
