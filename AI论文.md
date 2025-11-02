@@ -1,0 +1,2 @@
+- 美团光年之外产品负责人-谢青池：[终版：AI演义，36篇论文开启你的探索之旅.pdf](https://github.com/user-attachments/files/23289027/AI.36.pdf)
+  - https://w7py8ou4dk.feishu.cn/wiki/KacewdlmSiSGC9kUOKDch9gwnKf
