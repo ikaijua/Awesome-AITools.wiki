@@ -23,6 +23,15 @@ prompt：
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/46c5d3d6-01ee-4ab5-840d-f36f595cef87" />
 
+### 3. 写真摄影
+Prompt for Gemini nano banana 🍌
+
+Editorial 3x3 photo grid in a clean soft beige studio. Character (matches reference 100%) wearing lightweight dark navy shirt, ivory trousers, barefoot for raw simplicity. Lighting: large diffused key light directly front-right, silver reflector left, subtle rim from top. Shots to include: 1. extreme close-up of lips + cheekbone with blurred hand partially covering (85mm, f/1.8, razor-thin DOF); 2. tight crop on eyes looking into lens with reflection of light strip visible (85mm, f/2.0); 3. black & white close portrait resting chin on fist, face filling frame (50mm, f/2.2); 4. over-shoulder shot, blurred foreground fabric curtain framing half face (85mm, f/2.0); 5. very close frontal with hands overlapping face, light streak across eyes (50mm, f/2.5); 6. tight angled portrait showing hair falling into eyes, soft-focus background (85mm, f/2.2); 7. crop of hands touching jawline, eyes cropped out (50mm, f/3.2, detail-focused); 8. half-body seated sideways on low cube, head turned sharply away, blurred foreground (35mm, f/ 4.5); 9. intense close-up of profile with single tear-like water droplet, cinematic light slice across (85mm, f/ 1.9). Angles: mostly tight headshots with slight high/low tilts, maintaining variation. Capture RAW, professional muted grade, smooth tonal contrast, subtle cinematic grain. Mood: intimate, introspective, character-led editorial minimalism with delicate use of fabric as prop.
+
+<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/b2c1e25d-ff5e-4770-823d-6ecddebf0bdc" />
+
+参考：https://x.com/miilesus/status/1981800648036561146
+
 
 参考文章：
 - 数字生命卡兹克: [Nano Banana一战封神，我总结了10种官方不会告诉你的神级技巧](https://mp.weixin.qq.com/s/yVWOTqEzQ5fZbGlJDcxZfg)
