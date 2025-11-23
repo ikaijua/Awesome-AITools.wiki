@@ -8,7 +8,9 @@ Nano Banana Pro使用渠道：
 2. [aistudio](https://aistudio.google.com/prompts/new_chat?model=models%2Fgemini-3-pro-image-preview)：需要付费项目的密钥，限制IP地区
 3. [lmarea.ai](https://lmarena.ai/?mode=direct&chat-modality=image)
 
-Nano Banana开源的用法合集：https://github.com/PicoTrex/Awesome-Nano-Banana-images
+Nano Banana的用法合集：
+- https://github.com/PicoTrex/Awesome-Nano-Banana-images
+- 提示词词库： https://opennana.com/awesome-prompt-gallery/
 
 ### 1. 制作手办
 create a 1/7 scale commercialized figure of thecharacter in the illustration, in a realistic styie and environment.Place the figure on a computer desk, using a circular transparent acrylic base without any text.On the computer screen, display the ZBrush modeling process of the figure.Next to the computer screen, place a BANDAl-style toy packaging box printedwith the original artwork.
