@@ -1,9 +1,14 @@
 在线网站：
-1.  [gemini](https://gemini.google.com/app)
+1. [gemini](https://gemini.google.com/app)
 2. [aistudio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview)
 3. [lmarea.ai](https://lmarena.ai/?mode=direct&chat-modality=image)
 
-开源的用法合集：https://github.com/PicoTrex/Awesome-Nano-Banana-images
+Nano Banana Pro使用渠道：
+1. [gemini](https://gemini.google.com/app)：每天有免费额度，目前每天10次，限制IP地区
+2. [aistudio](https://aistudio.google.com/prompts/new_chat?model=models%2Fgemini-3-pro-image-preview)：需要付费项目的密钥，限制IP地区
+3. [lmarea.ai](https://lmarena.ai/?mode=direct&chat-modality=image)
+
+Nano Banana开源的用法合集：https://github.com/PicoTrex/Awesome-Nano-Banana-images
 
 ### 1. 制作手办
 create a 1/7 scale commercialized figure of thecharacter in the illustration, in a realistic styie and environment.Place the figure on a computer desk, using a circular transparent acrylic base without any text.On the computer screen, display the ZBrush modeling process of the figure.Next to the computer screen, place a BANDAl-style toy packaging box printedwith the original artwork.
