@@ -51,7 +51,7 @@ Editorial 3x3 photo grid in a clean soft beige studio. Character (matches refere
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/a54169ed-efe4-43be-a842-80481d6f8507" />
 
 Nona Banana Pro效果：
-<img width="1376" height="768" alt="75f3effd9b3549f3c63708c269df79f5" src="https://github.com/user-attachments/assets/dfda1236-6992-439c-8d8d-dfe4a30a5cda" />
+<img height="768" alt="75f3effd9b3549f3c63708c269df79f5" src="https://github.com/user-attachments/assets/dfda1236-6992-439c-8d8d-dfe4a30a5cda" />
 
 
 
