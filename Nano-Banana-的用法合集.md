@@ -41,6 +41,19 @@ Editorial 3x3 photo grid in a clean soft beige studio. Character (matches refere
 
 参考：https://x.com/miilesus/status/1981800648036561146
 
+### 4. 生成表情包
+提示词：
+为我生成图中角色的绘制 Q 版的，LINE 风格的半身像表情包，注意头饰要正确
+彩色手绘风格，使用 4x6 布局，涵盖各种各样的常用聊天语句，或是一些有关的娱乐 meme
+其他需求：不要原图复制。所有标注为手写简体中文。
+生成的图片需为 4K 分辨率 16:9
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/a54169ed-efe4-43be-a842-80481d6f8507" />
+
+Nona Banana Pro效果：
+<img width="1376" height="768" alt="75f3effd9b3549f3c63708c269df79f5" src="https://github.com/user-attachments/assets/dfda1236-6992-439c-8d8d-dfe4a30a5cda" />
+
+
 
 参考文章：
 - 数字生命卡兹克: [Nano Banana一战封神，我总结了10种官方不会告诉你的神级技巧](https://mp.weixin.qq.com/s/yVWOTqEzQ5fZbGlJDcxZfg)
