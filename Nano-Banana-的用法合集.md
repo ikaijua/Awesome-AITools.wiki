@@ -75,7 +75,9 @@ Nona Banana Pro效果：
 技术规格： Octane渲染器，虚幻引擎5视觉质感，期刊级排版，信息设计杰作，体积光效，锐利对焦，专业调色。--ar 16:9 --v 6.0 --stylize 300 「以iphone发展史为例」
 
 ### 6.人物不同发型的照片
-<img width="832" height="1248" alt="Gemini_Generated_Image_5vx24b5vx24b5vx2" src="https://github.com/user-attachments/assets/4072a540-4b9a-4032-a9b0-fb2b72bffffb" />
+
+![Camera_1040g3k831q8p9ivcgad05p4gd8b3on154ihsvjo (1)](https://github.com/user-attachments/assets/7429cae7-b805-4d5d-ab13-082142aae195)
+
 
 提示词：
 制作9宫格的照片，只修改人物的发型，推荐9款适合职业女性的发型，轮廓和外形样貌不变，仪式和朝向也不要变化，发型要包含短发和长发，丰富一些
