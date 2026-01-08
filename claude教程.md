@@ -1,2 +1,2 @@
-- claude免费从入门到精通:https://claudecode.tangshuang.net/
+- Claude Code免费从入门到精通:https://claudecode.tangshuang.net/
 - Anthropic出品的Claude的相关课程，包括API、MCP、Claude Code的使用教程：https://anthropic.skilljar.com/
