@@ -1,4 +1,4 @@
 - Claude Code最佳实践: https://code.claude.com/docs/zh-CN/best-practices
 - Claude Code免费从入门到精通:https://claudecode.tangshuang.net/
 - Anthropic出品的Claude的相关课程，包括API、MCP、Claude Code的使用教程：https://anthropic.skilljar.com/
-- https://github.com/shareAI-lab/learn-claude-code: 用 12 个渐进式的 session 拆解了 Claude Code 这类编程 Agent 的内部机制。核心理念很硬核："Bash is all you need"，一个 while 循环 + 工具调用，就是 Agent 的全部本质。12 节课层层递进，规划、子 Agent、上下文压缩、多 Agent 协作、工作区隔离…… 到最后你会发现整个架构的复杂度是自然生长出来的。
+- https://github.com/shareAI-lab/learn-claude-code: 用 12 个渐进式的课程拆解了 Claude Code 这类编程 Agent 的内部机制。核心理念很硬核："Bash is all you need"，一个 while 循环 + 工具调用，就是 Agent 的全部本质。12 节课层层递进，规划、子 Agent、上下文压缩、多 Agent 协作、工作区隔离…… 到最后你会发现整个架构的复杂度是自然生长出来的。
