@@ -30,14 +30,14 @@ prompt：
 
 生成的图片结果：
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/46c5d3d6-01ee-4ab5-840d-f36f595cef87" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/46c5d3d6-01ee-4ab5-840d-f36f595cef87" />
 
 ### 3. 写真摄影
 Prompt for Gemini nano banana 🍌
 
 Editorial 3x3 photo grid in a clean soft beige studio. Character (matches reference 100%) wearing lightweight dark navy shirt, ivory trousers, barefoot for raw simplicity. Lighting: large diffused key light directly front-right, silver reflector left, subtle rim from top. Shots to include: 1. extreme close-up of lips + cheekbone with blurred hand partially covering (85mm, f/1.8, razor-thin DOF); 2. tight crop on eyes looking into lens with reflection of light strip visible (85mm, f/2.0); 3. black & white close portrait resting chin on fist, face filling frame (50mm, f/2.2); 4. over-shoulder shot, blurred foreground fabric curtain framing half face (85mm, f/2.0); 5. very close frontal with hands overlapping face, light streak across eyes (50mm, f/2.5); 6. tight angled portrait showing hair falling into eyes, soft-focus background (85mm, f/2.2); 7. crop of hands touching jawline, eyes cropped out (50mm, f/3.2, detail-focused); 8. half-body seated sideways on low cube, head turned sharply away, blurred foreground (35mm, f/ 4.5); 9. intense close-up of profile with single tear-like water droplet, cinematic light slice across (85mm, f/ 1.9). Angles: mostly tight headshots with slight high/low tilts, maintaining variation. Capture RAW, professional muted grade, smooth tonal contrast, subtle cinematic grain. Mood: intimate, introspective, character-led editorial minimalism with delicate use of fabric as prop.
 
-<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/b2c1e25d-ff5e-4770-823d-6ecddebf0bdc" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/b2c1e25d-ff5e-4770-823d-6ecddebf0bdc" />
 
 参考：https://x.com/miilesus/status/1981800648036561146
 
@@ -51,7 +51,7 @@ Editorial 3x3 photo grid in a clean soft beige studio. Character (matches refere
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/a54169ed-efe4-43be-a842-80481d6f8507" />
 
 Nona Banana Pro效果：
-<img height="768" alt="75f3effd9b3549f3c63708c269df79f5" src="https://github.com/user-attachments/assets/dfda1236-6992-439c-8d8d-dfe4a30a5cda" />
+<img height="300" alt="75f3effd9b3549f3c63708c269df79f5" src="https://github.com/user-attachments/assets/dfda1236-6992-439c-8d8d-dfe4a30a5cda" />
 
 
 ### 5. 巨幅产品史
@@ -81,3 +81,15 @@ Nona Banana Pro效果：
 
 提示词：
 制作9宫格的照片，只修改人物的发型，推荐9款适合职业女性的发型，轮廓和外形样貌不变，仪式和朝向也不要变化，发型要包含短发和长发，丰富一些，正面朝着镜头，只要包含头部，类似证件照
+
+### 7.制作角色三视图和装备图
+<img height="300" alt="1000002978" src="https://github.com/user-attachments/assets/0e7f0a7e-3d34-4ab1-98ef-f25942cb8888" />
+
+
+基于鸣人的角色和背景,请制作一份类似官方设定资料的角色资料卡。
+* 包含三视图:正面、侧面和背面
+* 添加角色面部表情的变化
+* 分解并展示武器、服装和装备的详细部分
+* 添加色板
+* 包含世界观设定的简要说明
+* 总体上,使用有组织的布局(白色背景)高分辨率、专业概念艺术风格
