@@ -1,3 +1,4 @@
+- Claude code 官方教程：https://anthropic.skilljar.com/claude-code-in-action
 - Claude Code最佳实践: https://code.claude.com/docs/zh-CN/best-practices
 - Claude Code免费从入门到精通:https://claudecode.tangshuang.net/
 - Anthropic出品的Claude的相关课程，包括API、MCP、Claude Code的使用教程：https://anthropic.skilljar.com/
