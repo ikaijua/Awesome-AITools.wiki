@@ -1,1 +1,2 @@
-官方使用案例：https://claude.com/resources/use-cases
+- Claude 官方课程：https://anthropic.skilljar.com/
+- 官方使用案例：https://claude.com/resources/use-cases
