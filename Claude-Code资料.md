@@ -1,3 +1,4 @@
+- Claude Code 快速开始：https://code.claude.com/docs/zh-CN/overview
 - Claude Code 官方教程：https://anthropic.skilljar.com/claude-code-in-action
 - Claude Code最佳实践: https://code.claude.com/docs/zh-CN/best-practices
 - Claude Code免费从入门到精通:https://claudecode.tangshuang.net/
