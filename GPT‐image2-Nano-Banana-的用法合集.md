@@ -1,4 +1,4 @@
-GPT-Image2 提示词与模板库:https://github.com/freestylefly/awesome-gpt-image-2 ![GitHub Repo stars](https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=social)
+GPT-Image2 提示词与模板库:[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) ![GitHub Repo stars](https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=social)
 
 在线网站：
 1. [gemini](https://gemini.google.com/app)
