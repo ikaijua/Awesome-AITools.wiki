@@ -1,5 +1,7 @@
 2023年5月，一份据称由OpenAI联合创始人Ilya Sutskever整理的机器学习研究文章清单在网络流传，被认为涵盖了AI领域90%的重要内容。据说这份论文清单是 2020 年 OpenAI 的联合创始人、首席科学家 Ilya Sutskever 给另一位计算机领域大神，id Software 联合创始人，致力于转行 AGI 的 John Carmack 编写的。该清单最初包含27项资料，涵盖1993-2020年间的论文、博客文章、课程和书籍章节。
 
+https://github.com/pageman/sutskever-30-implementations: 把这些论文全部用 Python 从零手写实现了，每个都做成了可直接跑的 Notebook。
+
 ## 1. Transformer 入门学习
 
 https://nlp.seas.harvard.edu/annotated-transformer
